@@ -1,0 +1,21 @@
+# ─── Credentials (NEVER upload to GitHub) ───
+config.properties
+
+# ─── Compiled Java classes ───
+*.class
+out/
+bin/
+
+# ─── IDE Files ───
+.idea/
+*.iml
+.vscode/
+*.project
+*.classpath
+
+# ─── OS Files ───
+.DS_Store
+Thumbs.db 
+
+# -- jar file 
+*.jar
